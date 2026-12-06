@@ -135,6 +135,7 @@ Found a dead link? A better free resource? A tip that saved you hours? **Open a 
 ## 🔗 The PenTrix Universe
 
 - 🎓 [**pentrix-academy**](https://github.com/mizazhaider-ceh/pentrix-academy) — the 37-track *curriculum* (this Codex is the *library*; the Academy is the *syllabus*)
+- 🌐 [**Ultimate-Cybersecurity-Resources-Hub**](https://github.com/mizazhaider-ceh/Ultimate-Cybersecurity-Resources-Hub) — the mega resource directory
 - 📚 [**Security-Books**](https://github.com/mizazhaider-ceh/Security-Books) — 160+ free security books (173★)
 - 🛠️ [**pentrix-arsenal**](https://github.com/mizazhaider-ceh/pentrix-arsenal) — my all-in-one bug bounty automation framework
 - 💼 [The PenTrix on LinkedIn](https://www.linkedin.com/company/the-pentrix) · [Founder](https://www.linkedin.com/in/muhammad-izaz-haider-091639314/) · 📧 mizazhaiderceh@gmail.com
